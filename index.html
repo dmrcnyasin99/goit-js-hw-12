@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Search and explore beautiful images." />
+    <title>Image Search</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/simplelightbox@2.14.3/dist/simple-lightbox.min.css"
+    />
+    <script type="module" crossorigin src="/goit-js-hw-12/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/goit-js-hw-12/assets/vendor-9AWuiCC5.js">
+    <link rel="stylesheet" crossorigin href="/goit-js-hw-12/assets/vendor-r3zWpoKB.css">
+    <link rel="stylesheet" crossorigin href="/goit-js-hw-12/assets/styles-DvPDDfy5.css">
+  </head>
+
+  <body>
+    <header class="header">
+      <form class="search-form" id="search-form">
+        <input
+          type="text"
+          name="searchQuery"
+          id="searchQuery"
+          placeholder="Search images..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <main>
+      <div class="loader" id="loader"></div>
+
+      <ul class="gallery" id="gallery"></ul>
+
+      <div class="load-more-container">
+        <button type="button" id="load-more" class="load-more-btn" hidden>
+          Load more
+        </button>
+      </div>
+
+      <p class="end-message" id="end-message" hidden>
+        We're sorry, but you've reached the end of search results.
+      </p>
+    </main>
+
+  </body>
+</html>
